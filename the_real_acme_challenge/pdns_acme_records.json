@@ -1,0 +1,12 @@
+{
+  "matan-p.redis.com": {
+    "soa": {
+      "content": "ns.matan-p.redis.com admin.matan-p.redis.com 3 86400 7200 604800 300"
+    },
+    "records": {
+      "_acme-challenge.matan-p.redis.com": [
+        "token123"
+      ]
+    }
+  }
+}
